@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Fraunces', Georgia, serif; color: #2b1d14; background: #fbf7f2; }
+
+.nav { display: flex; justify-content: space-between; align-items: center; padding: 12px 20px; background: #2b1d14; color: #fff; }
+.nav nav { display: flex; gap: 16px; }
+.nav a { color: #f3d9b1; }
+
+/* Slow on purpose: the banner slides in by animating margin-top, which moves layout every frame */
+.promo { background: #f3d9b1; padding: 14px 20px; text-align: center; font-weight: 700; animation: promo-in 0.6s ease-out; }
+@keyframes promo-in { from { margin-top: -120px; } to { margin-top: 0; } }
+
+.hero { min-height: 60vh; background: #6b4b35 center / cover no-repeat; color: #fff; display: grid; place-items: center; text-align: center; padding: 20px; }
+.hero h1 { font-size: clamp(2rem, 6vw, 4rem); margin: 0; text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5); }
+.hero-skeleton { min-height: 60vh; background: #6b4b35; }
+
+.shop { max-width: 760px; margin: 0 auto; padding: 24px 20px 80px; }
+.thumb { width: 100%; max-width: 420px; display: block; border-radius: 8px; margin-bottom: 20px; }
+#search { font: inherit; padding: 8px 10px; margin-right: 8px; }
+#add { font: inherit; padding: 8px 14px; background: #2b1d14; color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
+.cart { margin-left: 12px; }
+#list { padding-left: 20px; }
